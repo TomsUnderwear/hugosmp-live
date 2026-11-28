@@ -11104,6 +11104,21 @@
       "name": "f1swodaily",
       "source": "twitch",
       "addedAt": 1795900655569
+    },
+    {
+      "name": "aionser",
+      "source": "twitch",
+      "addedAt": 1795903508134
+    },
+    {
+      "name": "baby_propper",
+      "source": "twitch",
+      "addedAt": 1795903508135
+    },
+    {
+      "name": "mrbear_de",
+      "source": "twitch",
+      "addedAt": 1795903508135
     }
   ],
   "ignored": []
