@@ -11229,6 +11229,36 @@
       "name": "milospielt",
       "source": "twitch",
       "addedAt": 1795954140928
+    },
+    {
+      "name": "wardenfx",
+      "source": "twitch",
+      "addedAt": 1795957564661
+    },
+    {
+      "name": "beotamytv",
+      "source": "twitch",
+      "addedAt": 1795957564662
+    },
+    {
+      "name": "alex_prime116",
+      "source": "twitch",
+      "addedAt": 1795957564662
+    },
+    {
+      "name": "luval_live",
+      "source": "twitch",
+      "addedAt": 1795957564662
+    },
+    {
+      "name": "verfassen0",
+      "source": "twitch",
+      "addedAt": 1795957564662
+    },
+    {
+      "name": "quanto223",
+      "source": "twitch",
+      "addedAt": 1795957564662
     }
   ],
   "ignored": []
