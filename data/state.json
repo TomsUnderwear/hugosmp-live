@@ -11729,6 +11729,31 @@
       "name": "lmpks_tt",
       "source": "twitch",
       "addedAt": 1796146620554
+    },
+    {
+      "name": "huchich",
+      "source": "twitch",
+      "addedAt": 1796153345264
+    },
+    {
+      "name": "jonasfuchs29",
+      "source": "twitch",
+      "addedAt": 1796153345265
+    },
+    {
+      "name": "wedelero",
+      "source": "twitch",
+      "addedAt": 1796153345265
+    },
+    {
+      "name": "waxedcoppergolem",
+      "source": "twitch",
+      "addedAt": 1796153345265
+    },
+    {
+      "name": "1einfachich11",
+      "source": "twitch",
+      "addedAt": 1796153345265
     }
   ],
   "ignored": []
