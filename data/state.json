@@ -12384,6 +12384,36 @@
       "name": "fsgsurvival",
       "source": "twitch",
       "addedAt": 1796745851612
+    },
+    {
+      "name": "toxl_dmg",
+      "source": "twitch",
+      "addedAt": 1796823900875
+    },
+    {
+      "name": "tonygerman10",
+      "source": "twitch",
+      "addedAt": 1796823900875
+    },
+    {
+      "name": "seeleyx7_",
+      "source": "twitch",
+      "addedAt": 1796823900875
+    },
+    {
+      "name": "denizpaluten",
+      "source": "twitch",
+      "addedAt": 1796823900875
+    },
+    {
+      "name": "quara_wow02",
+      "source": "twitch",
+      "addedAt": 1796823900875
+    },
+    {
+      "name": "jullultv",
+      "source": "twitch",
+      "addedAt": 1796823900875
     }
   ],
   "ignored": []
