@@ -12829,6 +12829,11 @@
       "name": "wlanziegetv",
       "source": "twitch",
       "addedAt": 1797537300077
+    },
+    {
+      "name": "v3rtrauen",
+      "source": "twitch",
+      "addedAt": 1797549495599
     }
   ],
   "ignored": []
