@@ -13299,6 +13299,41 @@
       "name": "finanzamtfps",
       "source": "twitch",
       "addedAt": 1797715134187
+    },
+    {
+      "name": "lugiotwitch",
+      "source": "twitch",
+      "addedAt": 1797724538901
+    },
+    {
+      "name": "qperiix",
+      "source": "twitch",
+      "addedAt": 1797724538901
+    },
+    {
+      "name": "x0justus0x",
+      "source": "twitch",
+      "addedAt": 1797724538901
+    },
+    {
+      "name": "trexi14",
+      "source": "twitch",
+      "addedAt": 1797724538902
+    },
+    {
+      "name": "janisfn1",
+      "source": "twitch",
+      "addedAt": 1797724538902
+    },
+    {
+      "name": "noah_123gu",
+      "source": "twitch",
+      "addedAt": 1797724538902
+    },
+    {
+      "name": "felifnrb",
+      "source": "twitch",
+      "addedAt": 1797724538902
     }
   ],
   "ignored": []
