@@ -14059,6 +14059,16 @@
       "name": "meroxxmc",
       "source": "twitch",
       "addedAt": 1798162613958
+    },
+    {
+      "name": "luyal_pvp",
+      "source": "twitch",
+      "addedAt": 1798185880848
+    },
+    {
+      "name": "lxo12_",
+      "source": "twitch",
+      "addedAt": 1798185880849
     }
   ],
   "ignored": []
